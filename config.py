@@ -1,13 +1,13 @@
 CHUNK_SIZE = 500
 CHUNK_OVERLAP = 50
-DEFAULT_MODEL = "gemini/gemini-2.5-flash"
+DEFAULT_MODEL = "gemini/gemini-3.8-flash"
 AVAILABLE_MODELS = {
-    "Gemini 2.5 Flash": "gemini/gemini-2.5-flash",
+    "Gemini 3.8 Flash": "gemini/gemini-3.8-flash",
 }
-GUARD_MODEL = "gemini/gemini-2.5-flash-lite"
+GUARD_MODEL = "gemini/gemini-3.5-flash-lite"
 SIMILARITY_THRESHOLD = 0.2
 TAVILY_MAX_RESULTS = 5
-EMBEDDING_MODEL = "BAAI/bge-base-en-v1.5"
+EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 KNOWLEDGE_BASE_DIR = "data/chroma"
 MCP_HOST = "127.0.0.1"
 MCP_PORT = 8001

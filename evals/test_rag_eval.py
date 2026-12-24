@@ -47,7 +47,7 @@ EVALS_DIR = Path(__file__).parent
 TESTSET = json.loads((EVALS_DIR / "testset.json").read_text())
 DOCUMENT = EVALS_DIR / TESTSET["document"]
 
-JUDGE_MODEL = "gemini-2.5-flash-lite"
+JUDGE_MODEL = "gemini-3.5-flash-lite"
 THRESHOLD = 0.7
 # 0.5 = the right chunk is at least on rank 2; the LLM reads all retrieved chunks.
 PRECISION_THRESHOLD = 0.5

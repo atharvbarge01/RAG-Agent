@@ -122,7 +122,7 @@ The evals workflow runs on every pull request that touches the agent, the config
 | Tool | Returns |
 |---|---|
 | `search_documents(query)` | the most relevant passages with file name and page |
-| `list_documents()` | the files in the knowledge base |
+| `list_documents()` 0| the files in the knowledge base |
 
 The server calls no LLM, so it needs no API keys.
 
